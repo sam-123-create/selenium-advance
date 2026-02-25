@@ -18,6 +18,7 @@ public class SampleTestWithPom
 	@FindBy(name="user_password")
 	WebElement ele2;
 	
+	
 	@FindAll({@FindBy(id="submitButton") ,@FindBy(xpath="//input[@value='Login']")})
 	WebElement ele3;
 	
@@ -36,7 +37,7 @@ public class SampleTestWithPom
 		ele1.sendKeys("admin");
 		ele2.sendKeys("admin");
 		ele3.click();
-		
+		System.out.println("updating");
 		
 		
 	}
